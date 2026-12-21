@@ -173,43 +173,60 @@ function App() {
             <img src={ImgAreas} alt="" className="Img-art" />
             <div className="textoss">
               <div className="titulo" data-aos="fade-up">
-                <h1>O que fazemos pelo seu negócio</h1>
+                <h1>Áreas de atuação</h1>
               </div>
+              <p>Conheça algumas das situações em que posso te ajudar.</p>
 
               <div className="textos-areas">
                 <div className="coluna" data-aos="fade-left">
                   <div className="area1">
                     <img src={IconeDirCivil} alt="" />
                     <span className="area-number">01</span>
-                    <h1>Direito Civil</h1>
+                    <h1>Direito Trabalhista</h1>
                     <li>
                       <p>
-                        Atua na resolução de conflitos do dia a dia entre pessoas e empresas, como contratos, cobranças, indenizações e responsabilidades.
+                        Estabilidade da gestante
                       </p>
                     </li>
-                    <li><p>Tem como objetivo garantir direitos e deveres nas relações civis.</p></li>
+                    <li><p>Rescisão indireta</p></li>
+                    <li><p>Reversão de justa causa</p></li>
+                    <li><p>Verbas rescisórias</p></li>
+                    <li><p>Trabalho sem carteira assinada</p></li>
+                    <li><p>Horas extras e adicionais</p></li>
+                    <li><p>Assédio moral e sexual</p></li>
+                    <li><p>Acidentes de trabalho</p></li>
                   </div>
                   <div className="area1">
                     <img src={IconeFamily} alt="" />
                     <span className="area-number">02</span>
-                    <h1>Direito de Família</h1>
+                    <h1>Direito Civil</h1>
                     <li>
                       <p>
-                        Cuida das relações familiares, como divórcio, pensão alimentícia, guarda de filhos e inventários.
+                        Indenizações por danos morais e materiais
                       </p>
                     </li>
-                    <li><p>Tem como objetivo proteger vínculos, direitos e interesses das partes envolvidas, com sensibilidade e responsabilidade.</p></li>
+                    <li><p>Elaboração e revisão de contratos</p></li>
+                    <li><p>Cobranças de dívidas</p></li>
+                    <li><p>Descumprimento de contratos</p></li>
+                    <li><p>Conflitos entre vizinhos</p></li>
+                    <li><p>Problemas com imóveis e aluguéis</p></li>
+                    <li><p>Responsabilidade civil</p></li>
                   </div>
                   <div className="area1">
                     <img src={IconBusiness2} alt="" />
                     <span className="area-number">03</span>
-                    <h1>Direito Trabalhista</h1>
+                    <h1>Direito de Família e Sucessões</h1>
                     <li>
                       <p>
-                        Defende os direitos de empregados e empregadores nas relações de trabalho.
+                        Divórcio consensual e litigioso
                       </p>
                     </li>
-                    <li><p>Tem como objetivo resolver questões como verbas rescisórias, horas extras, assédio e acordos trabalhistas.</p></li>
+                    <li><p>Pensão alimentícia</p></li>
+                    <li><p>Guarda e regulamentação de visitas</p></li>
+                    <li><p>Reconhecimento e dissolução de união estável</p></li>
+                    <li><p>Partilha de bens</p></li>
+                    <li><p>Investigação de paternidade</p></li>
+                    <li><p>Inventários e heranças</p></li>
                   </div>
                 </div>
                 <div className="coluna" data-aos="fade-right">
@@ -219,10 +236,15 @@ function App() {
                     <h1>Direito Previdenciário</h1>
                     <li>
                       <p>
-                        Atua na garantia de benefícios do INSS, como aposentadorias, pensões e auxílios.
+                        Aposentadorias
                       </p>
                     </li>
-                    <li><p>Tem como objetivo assegurar proteção e estabilidade financeira em momentos importantes da vida.</p></li>
+                    <li><p>Auxílio por incapacidade temporária</p></li>
+                    <li><p>Salário-maternidade</p></li>
+                    <li><p>Pensão por morte</p></li>
+                    <li><p>BPC/LOAS</p></li>
+                    <li><p>Benefícios negados pelo INSS</p></li>
+                    <li><p>Revisão de benefícios</p></li>
                   </div>
                   <div className="area1">
                     <img src={IconeCart} alt="" />
@@ -230,10 +252,15 @@ function App() {
                     <h1>Direito do Consumidor</h1>
                     <li>
                       <p>
-                        Protege o consumidor em relações de compra e prestação de serviços.
+                        Negativação indevida
                       </p>
                     </li>
-                    <li><p>Tem como objetivo resolver problemas como cobranças indevidas, produtos com defeito e falhas na prestação de serviços.</p></li>
+                    <li><p>Cobranças abusivas</p></li>
+                    <li><p>Fraudes e golpes bancários</p></li>
+                    <li><p>Empréstimos não autorizados</p></li>
+                    <li><p>Produtos com defeito</p></li>
+                    <li><p>Problemas com planos de saúde</p></li>
+                    <li><p>Atrasos e cancelamentos de voos</p></li>
                   </div>
                   <div className="area1">
                     <img src={IconeTransito} alt="" />
@@ -241,10 +268,15 @@ function App() {
                     <h1>Direito de Trânsito</h1>
                     <li>
                       <p>
-                        Atua na orientação e defesa de condutores e proprietários de veículos em questões relacionadas ao trânsito.
+                        Recursos de multas
                       </p>
                     </li>
-                    <li><p>Tem como objetivo auxiliar em casos de multas, suspensão ou cassação da CNH e responsabilidades em acidentes de trânsito.</p></li>
+                    <li><p>Suspensão da CNH</p></li>
+                    <li><p>Cassação da CNH</p></li>
+                    <li><p>Defesa em processos administrativos</p></li>
+                    <li><p>Infrações da Lei Seca</p></li>
+                    <li><p>Acidentes de trânsito</p></li>
+                    <li><p>Indenizações por danos materiais e morais</p></li>
                   </div>
                 </div>
               </div>

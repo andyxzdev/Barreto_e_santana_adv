@@ -99,7 +99,7 @@ function Sobre() {
           </div>
         </section>
 
-        <section className="Equipe" id="equipe">
+        <section className="Equipe" id="equipe" style={{ display: "none" }}>
           <div className="infos">
             <div className="texto" data-aos="fade-left">
               <h1>Conheça nossa equipe</h1>
@@ -208,7 +208,7 @@ function Sobre() {
           </div>
         </section>
 
-        <section className="Como-trabalhamos" id="como-trabalhamos">
+        <section className="Como-trabalhamos" id="como-trabalhamos" style={{ display: "none" }}>
           <div className="infos">
             <h1 data-aos="fade-left">Como trabalhamos</h1>
             <div className="quadrados-espaco">
