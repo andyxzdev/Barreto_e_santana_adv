@@ -207,6 +207,17 @@
       font-size: 1.2rem;
       letter-spacing: 3px;
     }
+
+    .rating-row {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .review-date {
+      color: #5f6368;
+      font-size: 0.9rem;
+    }
   }
 }
 

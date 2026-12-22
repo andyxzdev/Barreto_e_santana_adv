@@ -3,11 +3,6 @@ import AOS from "aos";
 import "aos/dist/aos.css";
 import "./Sobre.scss";
 
-import IconSearch from "../../assets/icons/search.svg";
-import IconPapper from "../../assets/icons/papper.svg";
-import IconDirCivil from "../../assets/icons/civil.svg";
-import IconHands from "../../assets/icons/hands.svg";
-
 import ImgDra1 from "../../assets/arts/anna-clara-sobre-sem-dourado.png";
 import ImgMotivos from "../../assets/arts/nova2.jpg";
 import ImgEquipe from "../../assets/arts/nova3.jpg";
@@ -208,49 +203,36 @@ function Sobre() {
           </div>
         </section>
 
-        <section className="Como-trabalhamos" id="como-trabalhamos" style={{ display: "none" }}>
+        <section className="Como-trabalhamos" id="como-trabalhamos">
           <div className="infos">
-            <h1 data-aos="fade-left">Como trabalhamos</h1>
-            <div className="quadrados-espaco">
-              <div className="quadrado" data-aos="fade-up">
-                <img src={IconSearch} alt="" />
-                <h3>Análise detalhada do caso</h3>
-                <p>
-                  Avaliação minuciosa de documentos, contexto fático e riscos
-                  jurídicos para definição das melhores estratégias iniciais.
-                  Foco em precisão técnica e diagnóstico completo.
-                </p>
-              </div>
-              <div className="quadrado" data-aos="fade-down">
-                <img src={IconPapper} alt="" />
-                <h3>Consultoria Civil e Contratual</h3>
-                <p>
-                  Atuação voltada à prevenção de conflitos, estruturação de
-                  contratos, blindagem jurídica e orientação contínua para
-                  empresas que buscam segurança, conformidade e redução de
-                  riscos.
-                </p>
-              </div>
-              <div className="quadrado" data-aos="fade-up">
-                <img src={IconDirCivil} alt="" />
-                <h3>Contencioso e prevenção trabalhista</h3>
-                <p>
-                  Análise de rotinas internas, revisão de procedimentos,
-                  orientação sobre riscos trabalhistas e condução de defesas
-                  técnicas para mitigar passivo atual e futuro.
-                </p>
-              </div>
-              <div className="quadrado" data-aos="fade-down">
-                <img src={IconHands} alt="" />
-                <h3>Acompanhamento e suporte contínuo</h3>
-                <p>
-                  Estudo criterioso da documentação, do contexto e dos riscos
-                  jurídicos para definir a melhor estratégia desde o início, com
-                  precisão técnica e visão completa da situação.
-                </p>
-              </div>
+            <h1 className="processo-titulo" data-aos="fade-left">Como trabalhamos</h1>
+            <p className="processo-descricao">
+              Da primeira análise à eventual atuação administrativa ou judicial,
+              o caso é conduzido conforme sua necessidade.
+            </p>
+            <div className="etapas-processo">
+              <article className="etapa-processo" data-aos="fade-up">
+                <span>01</span>
+                <div>
+                  <h2>Contato inicial</h2>
+                  <p>Nossa equipe identifica a natureza da situação e orienta sobre os próximos passos do atendimento.</p>
+                </div>
+              </article>
+              <article className="etapa-processo" data-aos="fade-up">
+                <span>02</span>
+                <div>
+                  <h2>Consulta individual</h2>
+                  <p>Avaliação jurídica do caso, documentação, riscos, prazos e medidas possíveis, conforme a necessidade.</p>
+                </div>
+              </article>
+              <article className="etapa-processo" data-aos="fade-up">
+                <span>03</span>
+                <div>
+                  <h2>Atuação jurídica</h2>
+                  <p>Quando indicada e contratada, a atuação é estruturada de forma individualizada para a demanda.</p>
+                </div>
+              </article>
             </div>
-            <ButtonContact Text="Agendar atendimento" />
           </div>
         </section>
         <FooterSobre />
