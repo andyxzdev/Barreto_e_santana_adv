@@ -3,7 +3,6 @@ import "./FeedbackCarousel.scss";
 
 import Img1 from "../../feedbacks/img1.png";
 import Img2 from "../../feedbacks/img2.png";
-import Img3 from "../../feedbacks/img3.jpeg";
 import Img4 from "../../feedbacks/img4.jpeg";
 
 const feedbacks = [
@@ -26,10 +25,32 @@ const feedbacks = [
     avatar: Img1,
   },
   {
-    name: "Amanda Ferreira",
-    role: "Medida Urgente",
-    text: "Precisávamos de uma resposta rápida e técnica. A dedicação da equipe foi essencial para que o juiz reconhecesse nosso direito em sede de tutela de urgência.",
-    avatar: Img3,
+    name: "Wellington Soares Menezes",
+    role: "2 avaliações · 0 foto",
+    text: "Ótima advogada super indico",
+    date: "Há 7 semanas",
+    avatar: null,
+  },
+  {
+    name: "Luciana de Paula",
+    role: "1 avaliação · 0 foto",
+    text: "Advogada maravilhosa. Super indico de olhos fechados. Atenciosa com os clientes.",
+    date: "Há 9 semanas",
+    avatar: null,
+  },
+  {
+    name: "Letícia Caroline",
+    role: "2 avaliações · 0 foto",
+    text: "Maravilhosa, excelente profissional",
+    date: "Há 9 semanas",
+    avatar: null,
+  },
+  {
+    name: "Adriana Alves",
+    role: "",
+    text: "Gostaria de registrar meu agradecimento e reconhecimento pelo trabalho da Dra. [Ana Clara Barreto]. Ela conduziu meu caso com ética e determinação, alcançando o melhor resultado possível. Sempre muito atenciosa e pronta para esclarecer minhas dúvidas. Uma advogada brilhante e dedicada. Excelente profissional!",
+    date: "2 meses atrás",
+    avatar: null,
   },
 ];
 
@@ -116,17 +137,20 @@ export default function FeedbackCarousel() {
                   {/* <div className="avatar-number">
                     {String(i + 1).padStart(2, "0")}
                   </div> */}
-                  <img src={item.avatar} alt={item.name} />
+                  {item.avatar && <img src={item.avatar} alt={item.name} />}
                   <div>
                     <strong>{item.name}</strong>
-                    <span>{item.role}</span>
+                    {item.role && <span>{item.role}</span>}
                   </div>
                   <span className="google-g" aria-hidden="true">G</span>
                 </div>
 
                 <p>“{item.text}”</p>
 
-                <div className="stars">★★★★★</div>
+                <div className="rating-row">
+                  <span className="stars">★★★★★</span>
+                  {item.date && <span className="review-date">{item.date}</span>}
+                </div>
               </div>
             ))}
           </div>
